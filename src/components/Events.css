@@ -1,0 +1,25 @@
+/* CSS: Estilizando o botão */
+.meu-botao {
+    background-color: #ff0000;
+    /* Cor de fundo */
+    color: #fff;
+    /* Cor do texto */
+    padding: 10px 20px;
+    /* Espaçamento interno (vertical e horizontal) */
+    border: none;
+    /* Remove a borda padrão */
+    border-radius: 5px;
+    /* Cantos arredondados */
+    cursor: pointer;
+    /* Muda o cursor para uma mão ao passar sobre o botão */
+    font-size: 16px;
+    /* Tamanho da fonte */
+    transition: background-color 0.3s ease;
+    /* Animação suave ao mudar de cor */
+}
+
+/* Efeito ao passar o mouse (hover) */
+.meu-botao:hover {
+    background-color: #0056b3;
+    /* Cor de fundo mais escura */
+}
